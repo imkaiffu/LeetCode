@@ -27,6 +27,6 @@ class Solution {
             }
         }
 
-        return resultIndex;
+        return resultIndex; 
     }
 }
