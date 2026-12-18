@@ -14,7 +14,7 @@ class Solution {
 
         for (int r = 1; r <= n; r++) {
             dp[r] = Long.MAX_VALUE;
-            for (int l = 0; l < r; l++) {
+            for (int l = 0; l <= r; l++) {
                 long subCost = prefNum[r] * (prefCost[r] - prefCost[l]) + k * (totalCost - prefCost[l]);
                 dp[r] = Math.min(dp[r], dp[l] + subCost);
             }
